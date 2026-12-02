@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂有一说一(U1S1)**
 >
-> [访问官网](https://eoht.net/serve/airport/u1s1) · [查看套餐与优惠码](https://eoht.net/serve/airport/u1s1#u1s1-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/u1s1#u1s1-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/u1s1" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/u1s1#u1s1-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/u1s1#u1s1-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付 ¥20、120GB/月；年付包 ¥96/年、60GB/月，需一次支付全年费用，流量按月重置。
 > - **线路与使用**：BGP 三网优化与 IEPL 专线出口，采用 SS 协议，通用订阅可导入兼容客户端；不限制 IP 与设备数量，但仍受套餐流量和周期限制，没有不限时套餐。
