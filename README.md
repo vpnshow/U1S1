@@ -12,8 +12,8 @@
 > <a href="https://eoht.net/serve/airport/u1s1" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/u1s1#u1s1-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/u1s1#u1s1-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付 ¥20、120GB/月；年付包 ¥96/年、60GB/月，需一次支付全年费用，流量按月重置。
-> - **线路与使用**：BGP 三网优化与 IEPL 专线出口，采用 SS 协议，通用订阅可导入兼容客户端；不限制 IP 与设备数量，但仍受套餐流量和周期限制，没有不限时套餐。
 > - **新人优惠**：`U1S1` 享 8.5 折，**¥96 年包不适用**。
+> - **线路与使用**：BGP 三网优化与 IEPL 专线出口，采用 SS 协议，通用订阅可导入兼容客户端；不限制 IP 与设备数量，但仍受套餐流量和周期限制，没有不限时套餐。
 >
 
 有一说一（U1S1）采用 **BGP 三网智能优化 + IEPL 专线出口**及 **SS 协议**，支持 **通用订阅**，不限制 IP 地址与连接设备数量。月付套餐从 **¥20、120GB/月**起；最低年付为 **¥96/年、60GB/月**，折合 **¥8/月**。新人可使用 **8.5 折优惠码 `U1S1`**，**¥96 年包不适用**；服务介绍还列有流媒体与 AI 工具解锁及个人、企业定制。
